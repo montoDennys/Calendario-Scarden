@@ -23,7 +23,7 @@
 const CONFIG = {
   title: "Scarden",
   motto: "Un giorno alla volta, ti amo di più.",
-  startDate: "2026-12-02",
+  startDate: "2026-12-01",
   unlockByDate: true,
 
   gifts: [
