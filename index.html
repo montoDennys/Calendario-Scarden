@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scarden</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="page">
+    <header class="hero">
+      <h1 id="title" class="hero__title">Scarden</h1>
+      <p id="motto" class="hero__motto"></p>
+      <p id="status" class="hero__status" aria-live="polite"></p>
+    </header>
+
+    <ol id="grid" class="grid"></ol>
+  </main>
+
+  <dialog id="gift" class="gift" aria-labelledby="giftTitle">
+    <figure id="giftPhoto" class="gift__photo" hidden>
+      <img id="giftImage" alt="">
+    </figure>
+    <div class="gift__body">
+      <p id="giftDay" class="gift__day"></p>
+      <h2 id="giftTitle" class="gift__title"></h2>
+      <p id="giftMessage" class="gift__message"></p>
+      <button id="giftClose" class="gift__close" type="button">Cerrar</button>
+    </div>
+  </dialog>
+
+  <p id="toast" class="toast" role="status" aria-live="polite"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

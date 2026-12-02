@@ -1,0 +1,352 @@
+:root {
+  --wine: #3b0f1f;
+  --wine-deep: #26090f;
+  --pine: #1f4d3f;
+  --ivory: #f3e9e4;
+  --red: #b22a47;
+  --rose: #f2c9d0;
+  --gold: #d9ae62;
+  --paper: #fcf3f1;
+
+  --display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --body: "Karla", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { color-scheme: dark; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--wine) 0%, var(--wine-deep) 100%);
+  background-attachment: fixed;
+  color: var(--paper);
+  font-family: var(--body);
+}
+
+.page {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 3rem 1.1rem 4rem;
+  text-align: center;
+}
+
+/* ---------- Encabezado ---------- */
+
+.hero__title {
+  margin: 0;
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(3.8rem, 17vw, 8rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--gold);
+}
+
+.hero__motto {
+  margin: 0.7rem 0 0;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: clamp(1.1rem, 3.8vw, 1.55rem);
+  color: var(--rose);
+}
+
+.hero__status {
+  margin: 1.5rem 0 0;
+  font-size: 0.98rem;
+  color: rgba(252, 243, 241, 0.75);
+}
+
+/* ---------- Cuadrícula de regalos ---------- */
+
+.grid {
+  list-style: none;
+  margin: 2.2rem auto 0;
+  padding: 0;
+  max-width: 34rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    max-width: 44rem;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+}
+
+.cell--finale { grid-column: 1 / -1; }
+
+/* ---------- Paquete ---------- */
+
+.parcel {
+  --wrap: var(--pine);
+  --ribbon: var(--gold);
+  --tag-bg: var(--ivory);
+  --tag-fg: var(--pine);
+
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--wrap);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+  font-family: var(--display);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+/* El papel de regalo sigue los colores de Italia: verde, marfil y rojo */
+.cell:nth-child(3n + 2) .parcel {
+  --wrap: var(--ivory);
+  --ribbon: var(--red);
+  --tag-bg: var(--red);
+  --tag-fg: var(--ivory);
+}
+
+.cell:nth-child(3n) .parcel {
+  --wrap: var(--red);
+  --ribbon: var(--gold);
+  --tag-bg: var(--ivory);
+  --tag-fg: var(--red);
+}
+
+.cell--finale .parcel {
+  --wrap: var(--rose);
+  --ribbon: var(--red);
+  --tag-bg: var(--red);
+  --tag-fg: var(--rose);
+  aspect-ratio: 16 / 6;
+}
+
+/* Cintas */
+.parcel::before,
+.parcel::after {
+  content: "";
+  position: absolute;
+  background: var(--ribbon);
+  transition: transform 0.45s ease;
+}
+
+.parcel::before {
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 14%;
+  transform: translateX(-50%) scaleY(1);
+  transform-origin: top;
+}
+
+.parcel::after {
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 14%;
+  transform: translateY(-50%) scaleX(1);
+  transform-origin: left;
+}
+
+.cell--finale .parcel::before { width: 8%; }
+.cell--finale .parcel::after { height: 24%; }
+
+/* Etiqueta con el número */
+.num {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--tag-bg);
+  color: var(--tag-fg);
+  box-shadow: 0 0 0 3px var(--ribbon);
+  font-size: 1.2rem;
+  font-weight: 500;
+  transition: opacity 0.3s ease;
+}
+
+.cell--finale .num {
+  width: 3.4rem;
+  height: 3.4rem;
+  font-size: 1.6rem;
+}
+
+/* Estados */
+.is-locked {
+  filter: saturate(0.45) brightness(0.65);
+  cursor: not-allowed;
+}
+
+.is-ready {
+  box-shadow:
+    0 0 0 2px var(--wine),
+    0 0 0 4px var(--gold),
+    0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.is-ready:hover { transform: translateY(-2px); }
+
+/* Al abrirlo, la cinta se deshace */
+.is-ready.untying::before { transform: translateX(-50%) scaleY(0); }
+.is-ready.untying::after { transform: translateY(-50%) scaleX(0); }
+.is-ready.untying .num { opacity: 0; }
+
+.is-opened {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px rgba(217, 174, 98, 0.55);
+}
+
+.is-opened::before,
+.is-opened::after { display: none; }
+
+.is-opened .num {
+  width: auto;
+  height: auto;
+  background: none;
+  box-shadow: none;
+  color: var(--gold);
+  font-size: 1.15rem;
+  margin-bottom: 0.9rem;
+}
+
+.cell--finale .is-opened .num { font-size: 1.5rem; margin-bottom: 1.2rem; }
+
+.heart {
+  position: absolute;
+  bottom: 14%;
+  left: 0;
+  right: 0;
+  color: var(--rose);
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.parcel:focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 3px;
+}
+
+.shake { animation: shake 0.35s ease; }
+
+@keyframes shake {
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+
+/* ---------- Ventana del regalo ---------- */
+
+.gift {
+  width: min(30rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  overflow: auto;
+  background: var(--paper);
+  color: var(--wine);
+  text-align: left;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+
+.gift::backdrop { background: rgba(22, 4, 10, 0.78); }
+
+.gift[open] { animation: pop 0.35s ease-out; }
+
+@keyframes pop {
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+.gift__photo { margin: 0; }
+
+.gift__photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.gift__body { padding: 1.4rem 1.6rem 1.7rem; }
+
+.gift__day {
+  margin: 0 0 0.3rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--red);
+}
+
+.gift__title {
+  margin: 0 0 0.8rem;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 1.9rem;
+  line-height: 1.15;
+}
+
+.gift__message {
+  margin: 0;
+  max-width: 60ch;
+  font-size: 1.06rem;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+.gift__close {
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--wine);
+  color: var(--paper);
+  font: 600 1rem var(--body);
+  cursor: pointer;
+}
+
+.gift__close:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+
+/* ---------- Aviso ---------- */
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(1.3rem + env(safe-area-inset-bottom, 0px));
+  max-width: calc(100vw - 2rem);
+  margin: 0;
+  padding: 0.75rem 1.2rem;
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--wine);
+  font-size: 0.98rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transform: translate(-50%, 10px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
