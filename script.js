@@ -34,7 +34,7 @@ const CONFIG = {
     },
     {
       title: "Un recuerdo nuestro",
-      message: "Piensa en el día que nos conocimos. Yo todavía sonrío cada vez que lo recuerdo.",
+      message: "Recorda en el primer día que nos vimos. Yo todavía sonrío cada vez que me acuerdo de la pelicula tan fea que vimos pero recuerdo mas nuestros primeros besos❤️.",
       image: ""
     },
     {
