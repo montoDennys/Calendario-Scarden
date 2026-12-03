@@ -38,8 +38,8 @@ const CONFIG = {
       image: ""
     },
     {
-      title: "Lo que más me gusta de ti",
-      message: "Tu risa. Pase lo que pase, siempre logra arreglarme el día.",
+      title: "ciò che mi piace di più di te",
+      message: "Tu risa, tus ojos. Pase lo que pase, siempre el verte en fotos, videos, persona de cualquier forma el verte me  arregla y me alegra el día.❤️",
       image: ""
     },
     {
