@@ -43,8 +43,8 @@ const CONFIG = {
       image: ""
     },
     {
-      title: "Un abrazo guardado",
-      message: "Este regalo es un abrazo largo, de esos que no quieren terminar. Puedes cobrarlo cuando quieras.",
+      title: "Un cupon con un gran sigfnicado",
+      message: "Este regalo se trata de un cupon valido para poder reclamar un video, foto de tu servidor🙈 (para canjearlo mandame captura del regalo)",
       image: ""
     },
     {
