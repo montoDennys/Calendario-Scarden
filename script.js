@@ -48,8 +48,8 @@ const CONFIG = {
       image: ""
     },
     {
-      title: "Nuestra canción",
-      message: "Ponla hoy y piensa en mí. Yo estaré pensando en ti.",
+      title: "Una cancion para ti",
+      message: "Quiero dedicarte esta cancion por muchas veces que te la he cantado y quiero que sepas que habla de muchas cosas que siento por ti y quiero seguir sientiendo, que esta cancion sea especial para los dos, y esta cancion es "usted" de luis miguel❤️",
       image: ""
     },
     {
