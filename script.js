@@ -49,7 +49,7 @@ const CONFIG = {
     },
     {
       title: "Una cancion para ti",
-      message: "Quiero dedicarte esta cancion por muchas veces que te la he cantado y quiero que sepas que habla de muchas cosas que siento por ti y quiero seguir sientiendo, que esta cancion sea especial para los dos, y esta cancion es "usted" de luis miguel❤️",
+      message: "Quiero dedicarte esta cancion por muchas veces que te la he cantado y quiero que sepas que habla de muchas cosas que siento por ti y quiero seguir sientiendo, que esta cancion sea especial para los dos, y esta cancion es 'usted' de luis miguel❤️",
       image: ""
     },
     {
