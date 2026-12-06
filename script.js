@@ -53,8 +53,8 @@ const CONFIG = {
       image: ""
     },
     {
-      title: "Un plan para los dos",
-      message: "Pronto te toca elegir un plan. Tú decides, yo te acompaño.",
+      title: "Una salida que nunca quiero olvidar",
+      message: "Este es un detalle para nunca olvidar la hermosa salida con que tuvimos a santa lucia y donde lleno de nervios te pedi que fueras mi novia, a la vez es un cupon para repetir un dia una salida a nuestro lugar especial, Ti amo❤️",
       image: ""
     },
     {
