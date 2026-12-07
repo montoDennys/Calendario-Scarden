@@ -59,7 +59,7 @@ const CONFIG = {
     },
     {
       title: "Gracias",
-      message: "Gracias por cuidarme, por escucharme y por quedarte.",
+      message: "Gracias por estar siempre conmigo a mi lado, por tus detalles, tus regalo, lo que haces por mi, por escucharme y por siempre estar a mi lado. Gracias❤️",
       image: ""
     },
     {
