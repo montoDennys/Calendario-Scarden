@@ -63,8 +63,8 @@ const CONFIG = {
       image: ""
     },
     {
-      title: "Una cena para los dos",
-      message: "Hoy me gustaría sentarme a cenar contigo, sin prisa y sin teléfonos.",
+      title: "Un dessert",
+      message: "Hoy tienes disponible un cupon para comprar un postre que tu quieras, solo tienes que mandar captura del cupon y decirme el postre que tu quieras🙈",
       image: ""
     },
     {
