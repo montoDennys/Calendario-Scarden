@@ -69,7 +69,7 @@ const CONFIG = {
     },
     {
       title: "Una promesa",
-      message: "Prometo seguir eligiéndote todos los días, también los días difíciles.",
+      message: "Prometo seguir estando a tu lado, quiero estar junto a ti cuando cumplas todos tus objetivos, metas y logros.❤️",
       image: ""
     },
     {
