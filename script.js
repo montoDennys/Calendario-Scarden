@@ -74,7 +74,7 @@ const CONFIG = {
     },
     {
       title: "Lo que sueño contigo",
-      message: "Un viaje largo, una casa llena de risas y domingos sin horario.",
+      message: "Sueño contigo en un futuro los dos siendo profesionales tener nuestra casita juntos, viajar a muchas partes del mundo juntos, conocer cada pueblito de honduras y sobre todo poder seguir junto contigo hasta viejitos.❤️",
       image: ""
     },
     {
