@@ -78,8 +78,8 @@ const CONFIG = {
       image: ""
     },
     {
-      title: "Carta de amor",
-      message: "Amor,\n\nno sé en qué momento te volviste mi lugar favorito, pero ahí estás.\nGracias por hacer todo más bonito.\n\nTuya siempre.",
+      title: "Estamos en epocas de frio",
+      message: "Sabes, estamos en epocas de frio, deberiamos de calentar el clima para que no nos de hipotermia del frio. podes canjear este cupo (mas recomendado en la noche)🙈",
       image: ""
     },
     {
