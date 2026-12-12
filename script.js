@@ -84,7 +84,7 @@ const CONFIG = {
     },
     {
       title: "Casi Navidad",
-      message: "Ya casi es Navidad y mi mejor regalo sigue siendo tenerte.",
+      message: "Ya casi es Navidad y mi mejor regalo que pudo haberme pasado este 2026 fue el poder tenerte en mi vida y poder hacerte pieza clave de mi vida, gracias por llegar a mi vida y llenarla de alegrias y momengo unicos que tengo solo con vos❤️.",
       image: ""
     },
     {
