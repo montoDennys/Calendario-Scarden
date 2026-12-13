@@ -89,7 +89,7 @@ const CONFIG = {
     },
     {
       title: "Il gran finale",
-      message: "Ti amo. Feliz Navidad, amor. Gracias por ser mi mejor regalo.",
+      message: "Ti amo. Feliz Navidad, amor. Gracias por ser mi mejor regalo este año, y como regalo de navidad y año nuevo quiero pagarte un vestido que lo haga mi suegrita🙈, te amo y muchas gracias por estar conmigo este año y quiero que sigas los proximos años❤️",
       image: ""
     }
   ]
